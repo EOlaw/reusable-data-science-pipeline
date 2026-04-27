@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Science Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ink: '#111827',
+                        line: '#d7dde8',
+                        panel: '#ffffff',
+                        muted: '#64748b',
+                        brand: '#2563eb',
+                        accent: '#0f766e'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="bg-slate-100 text-slate-900 antialiased">
+    <div class="app-container min-h-screen">
+        <aside class="sidebar border-r border-slate-200 bg-white">
+            <div class="flex h-14 items-center gap-2 border-b border-slate-200 px-4">
+                <div class="flex h-8 w-8 items-center justify-center rounded-md bg-blue-600 text-white">
+                    <i class="fas fa-chart-line text-xs"></i>
+                </div>
+                <div>
+                    <div class="text-sm font-semibold leading-4">DataSci Platform</div>
+                    <div class="text-[11px] text-slate-500">ML operations workspace</div>
+                </div>
+            </div>
+
+            <nav class="nav-menu px-2 py-3">
+                <button class="nav-item active" data-step="upload"><i class="fas fa-upload"></i><span>Upload</span></button>
+                <button class="nav-item" data-step="explore"><i class="fas fa-chart-pie"></i><span>Explore</span></button>
+                <button class="nav-item" data-step="clean"><i class="fas fa-broom"></i><span>Clean</span></button>
+                <button class="nav-item" data-step="features"><i class="fas fa-sliders"></i><span>Features</span></button>
+                <button class="nav-item" data-step="train"><i class="fas fa-brain"></i><span>Train</span></button>
+                <button class="nav-item" data-step="evaluate"><i class="fas fa-ranking-star"></i><span>Evaluate</span></button>
+                <button class="nav-item" data-step="explain"><i class="fas fa-lightbulb"></i><span>Explain</span></button>
+                <button class="nav-item" data-step="predict"><i class="fas fa-bolt"></i><span>Predict</span></button>
+            </nav>
+
+            <div class="mt-auto border-t border-slate-200 p-3">
+                <button class="btn-reset" onclick="DataSciApp.resetSession()">
+                    <i class="fas fa-rotate-left"></i><span>Reset session</span>
+                </button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="header border-b border-slate-200 bg-white">
+                <div>
+                    <p class="text-[11px] font-medium uppercase tracking-wide text-slate-500">Workspace</p>
+                    <h1 id="page-title" class="text-lg font-semibold text-slate-950">Upload Your Data</h1>
+                </div>
+                <div id="data-status" class="data-status">
+                    <i class="fas fa-database"></i><span>No data loaded</span>
+                </div>
+            </header>
+
+            <div class="content-wrapper">
+                <section class="step-content active" id="step-upload">
+                    <div class="grid gap-4 lg:grid-cols-[420px_1fr]">
+                        <div class="card">
+                            <div class="section-kicker">Import</div>
+                            <h2>Source dataset</h2>
+                            <div class="upload-zone mt-4" id="upload-zone">
+                                <i class="fas fa-cloud-arrow-up"></i>
+                                <h3>Drop CSV or Excel file</h3>
+                                <p>Click to browse, or drag a file here.</p>
+                                <p class="file-types">CSV, XLSX, XLS up to 50MB</p>
+                                <input type="file" id="file-input" accept=".csv,.xlsx,.xls" hidden>
+                            </div>
+                            <div class="upload-progress" id="upload-progress" hidden>
+                                <div class="progress-bar"><div class="progress-fill"></div></div>
+                                <span class="progress-text">Uploading...</span>
+                            </div>
+                        </div>
+                        <div class="card data-preview" id="data-preview" hidden>
+                            <div class="section-kicker">Preview</div>
+                            <h2>Dataset profile</h2>
+                            <div class="info-grid" id="data-info"></div>
+                            <div class="table-container">
+                                <table id="preview-table"><thead></thead><tbody></tbody></table>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="step-content" id="step-explore">
+                    <div class="card">
+                        <div class="section-kicker">Exploration</div>
+                        <h2>Visual diagnostics</h2>
+                        <div class="control-grid">
+                            <div class="option-group">
+                                <label>Visualization</label>
+                                <select id="viz-type">
+                                    <option value="distributions_grid">All Distributions</option>
+                                    <option value="correlation">Correlation Heatmap</option>
+                                    <option value="distribution">Single Distribution</option>
+                                    <option value="scatter">Scatter Plot</option>
+                                    <option value="boxplot">Box Plot</option>
+                                    <option value="countplot">Count Plot</option>
+                                </select>
+                            </div>
+                            <div class="option-group" id="viz-column-select" hidden>
+                                <label>Column</label><select id="viz-column"></select>
+                            </div>
+                            <div class="option-group" id="viz-xy-select" hidden>
+                                <label>X Axis</label><select id="viz-x"></select>
+                                <label class="mt-2">Y Axis</label><select id="viz-y"></select>
+                            </div>
+                            <button class="btn btn-primary" onclick="DataSciApp.generateVisualization()"><i class="fas fa-chart-line"></i>Generate</button>
+                        </div>
+                    </div>
+                    <div class="card" id="viz-result" hidden>
+                        <h2>Visualization</h2>
+                        <div class="viz-container"><img id="viz-image" src="" alt="Visualization"></div>
+                    </div>
+                    <div class="card">
+                        <h2>Statistics</h2>
+                        <div id="statistics-container"></div>
+                    </div>
+                </section>
+
+                <section class="step-content" id="step-clean">
+                    <div class="card">
+                        <div class="section-kicker">Preparation</div>
+                        <h2>Cleaning rules</h2>
+                        <div class="option-stack">
+                            <div class="option-card"><label class="checkbox-label"><input type="checkbox" id="clean-names" checked><span>Clean column names</span></label><p>Standardize labels for modeling.</p></div>
+                            <div class="option-card"><label class="checkbox-label"><input type="checkbox" id="handle-missing" checked><span>Handle missing values</span></label><div class="sub-options"><label>Strategy</label><select id="missing-strategy"><option value="median">Median</option><option value="mean">Mean</option><option value="mode">Mode</option><option value="drop">Drop rows</option></select></div></div>
+                            <div class="option-card"><label class="checkbox-label"><input type="checkbox" id="handle-outliers"><span>Handle outliers</span></label><div class="sub-options grid grid-cols-2 gap-3"><div><label>Method</label><select id="outlier-method"><option value="iqr">IQR</option><option value="zscore">Z-Score</option></select></div><div><label>Action</label><select id="outlier-action"><option value="clip">Clip</option><option value="remove">Remove</option></select></div></div></div>
+                            <div class="option-card"><label class="checkbox-label"><input type="checkbox" id="remove-duplicates" checked><span>Remove duplicate rows</span></label></div>
+                        </div>
+                        <button class="btn btn-primary" onclick="DataSciApp.cleanData()"><i class="fas fa-play"></i>Apply cleaning</button>
+                    </div>
+                    <div class="card" id="cleaning-report" hidden>
+                        <h2>Cleaning report</h2>
+                        <div id="cleaning-results"></div>
+                    </div>
+                </section>
+
+                <section class="step-content" id="step-features">
+                    <div class="card">
+                        <div class="section-kicker">Feature Store</div>
+                        <h2>Feature engineering</h2>
+                        <div class="feature-options">
+                            <div class="option-card"><h4>Numeric transformations</h4><div class="transform-group"><label>Log transform</label><select id="log-columns" multiple class="multi-select"></select></div><div class="transform-group"><label>Square root transform</label><select id="sqrt-columns" multiple class="multi-select"></select></div></div>
+                            <div class="option-card"><h4>Categorical encoding</h4><div class="transform-group"><label>Columns</label><select id="encode-columns" multiple class="multi-select"></select></div><div class="transform-group"><label>Method</label><select id="encoding-method"><option value="onehot">One-Hot Encoding</option><option value="label">Label Encoding</option><option value="frequency">Frequency Encoding</option></select></div></div>
+                        </div>
+                        <button class="btn btn-primary" onclick="DataSciApp.engineerFeatures()"><i class="fas fa-magic"></i>Apply transformations</button>
+                    </div>
+                    <div class="card">
+                        <div class="section-kicker">Model Matrix</div>
+                        <h2>Prepare for modeling</h2>
+                        <div class="control-grid">
+                            <div class="option-group"><label>Target column</label><select id="target-column"></select></div>
+                            <div class="option-group"><label>Task type</label><select id="task-type"><option value="auto">Auto-detect</option><option value="classification">Classification</option><option value="regression">Regression</option></select></div>
+                            <div class="option-group"><label>Test size <span id="test-size-value">20%</span></label><input type="range" id="test-size" min="0.1" max="0.4" step="0.05" value="0.2"></div>
+                            <div class="option-group"><label class="checkbox-label"><input type="checkbox" id="scale-features" checked><span>Scale features</span></label></div>
+                            <button class="btn btn-primary" onclick="DataSciApp.prepareData()"><i class="fas fa-diagram-project"></i>Prepare</button>
+                        </div>
+                    </div>
+                    <div class="card" id="prepare-result" hidden><h2>Prepared dataset</h2><div id="prepare-info"></div></div>
+                </section>
+
+                <section class="step-content" id="step-train">
+                    <div class="card">
+                        <div class="section-kicker">Training</div>
+                        <h2>Model selection</h2>
+                        <div class="model-selection" id="model-selection"></div>
+                        <button class="btn btn-primary" onclick="DataSciApp.trainModels()"><i class="fas fa-play-circle"></i>Train selected models</button>
+                    </div>
+                    <div class="card" id="training-progress" hidden><h2>Training progress</h2><div id="training-status"></div></div>
+                    <div class="card" id="training-results" hidden><h2>Training results</h2><div class="table-container"><table id="training-results-table"><thead><tr><th>Model</th><th>CV Score</th><th>CV Std</th><th>Status</th></tr></thead><tbody></tbody></table></div></div>
+                </section>
+
+                <section class="step-content" id="step-evaluate">
+                    <div class="card">
+                        <div class="section-kicker">Validation</div>
+                        <h2>Model evaluation</h2>
+                        <button class="btn btn-primary" onclick="DataSciApp.evaluateModels()"><i class="fas fa-check-double"></i>Evaluate all models</button>
+                    </div>
+                    <div class="card" id="evaluation-results" hidden><h2>Model comparison</h2><div class="table-container"><table id="evaluation-table"><thead></thead><tbody></tbody></table></div></div>
+                    <div class="card" id="eval-viz-section" hidden><h2>Evaluation plots</h2><div class="eval-buttons"><button class="btn" onclick="DataSciApp.plotConfusionMatrix()"><i class="fas fa-table-cells"></i>Confusion matrix</button><button class="btn" onclick="DataSciApp.plotROC()"><i class="fas fa-chart-line"></i>ROC curve</button></div><div class="viz-container" id="eval-viz-container"></div></div>
+                </section>
+
+                <section class="step-content" id="step-explain">
+                    <div class="card">
+                        <div class="section-kicker">Explainability</div>
+                        <h2>Feature importance</h2>
+                        <div class="control-grid"><div class="option-group"><label>Model</label><select id="explain-model"></select></div><button class="btn btn-primary" onclick="DataSciApp.explainModel()"><i class="fas fa-search-plus"></i>Generate</button></div>
+                    </div>
+                    <div class="card" id="shap-results" hidden><h2>Explanation results</h2><div class="viz-container"><img id="shap-plot" src="" alt="SHAP Plot"></div><div class="table-container"><table id="shap-table"><thead><tr><th>Rank</th><th>Feature</th><th>Importance</th></tr></thead><tbody></tbody></table></div></div>
+                </section>
+
+                <section class="step-content" id="step-predict">
+                    <div class="card">
+                        <div class="section-kicker">Serving</div>
+                        <h2>Prediction request</h2>
+                        <div class="option-group max-w-xs"><label>Model</label><select id="predict-model"></select></div>
+                        <div id="prediction-inputs"></div>
+                        <button class="btn btn-primary" onclick="DataSciApp.predict()"><i class="fas fa-bolt"></i>Predict</button>
+                    </div>
+                    <div class="card" id="prediction-result" hidden><h2>Prediction result</h2><div id="prediction-output"></div></div>
+                    <div class="card">
+                        <h2>Save model</h2>
+                        <div class="control-grid"><div class="option-group"><label>Model</label><select id="save-model-select"></select></div><div class="option-group"><label>Save name</label><input type="text" id="save-model-name" placeholder="my_model"></div><button class="btn btn-success" onclick="DataSciApp.saveModel()"><i class="fas fa-download"></i>Save</button></div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <div class="loading-overlay" id="loading-overlay" hidden>
+        <div class="loading-spinner"><i class="fas fa-cog fa-spin"></i><span id="loading-text">Processing...</span></div>
+    </div>
+    <div class="toast-container" id="toast-container"></div>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

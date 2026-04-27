@@ -1,0 +1,501 @@
+transaction_id,customer_name,customer_age,customer_country,product,unit_price,quantity,purchase_date,total_price
+5a6231a9-ec31-458b-92eb-e58e70c0b250,Shannon Jenkins,48,Uruguay,Monitor,993.14,2,2025-01-09,1986.28
+9376b14f-c4e4-4d69-a231-5e5138aa6039,Dawn Young,22,Pitcairn Islands,Headphones,57.03,2,2024-10-11,114.06
+6b7eaf42-407b-4491-94b2-241dba50491c,Mr. Richard Stewart,44,Niue,Tablet,505.28,1,2024-02-14,505.28
+64d4b328-612a-4ad5-99f1-a4f1032742d6,Kevin Mckinney,26,Sri Lanka,Tablet,1032.68,3,2024-09-16,3098.04
+89dbe00f-985f-4484-9378-754eefc9bf70,Casey Ross MD,55,Egypt,Headphones,153.03,4,2024-07-28,612.12
+8780a9fd-6ccd-48e2-94a9-b1b667e7ffe1,Meredith Kane,23,Taiwan,Phone,1278.29,1,2024-12-12,1278.29
+a55ed79d-bcbb-46a1-880e-33b79370cc8f,Christopher Kline,31,Hungary,Phone,1107.12,1,2024-10-26,1107.12
+834f20ee-30f1-4472-9c15-3dc1d0e3f297,Jennifer Gregory,53,Nigeria,Monitor,1186.82,3,2024-06-21,3560.46
+cbabdab1-97ef-4802-84a9-ea201ce2d5c6,Dawn Lane,30,Niue,Phone,766.25,4,2025-11-23,3065.0
+ba8ee1fe-2bec-429b-b81c-e970d48a89e0,Travis Gilbert,71,Czech Republic,Headphones,1211.65,4,2025-02-20,4846.6
+cf7fa2c5-5982-4caa-83c4-84aad2dcce6e,Kevin Reyes,41,Georgia,Monitor,124.1,3,2024-07-16,372.29999999999995
+2d95c22b-3255-4422-ae95-44c7b447d30c,James House,63,Palau,Phone,1016.97,5,2024-07-18,5084.85
+5c92de7d-f39e-4c07-ba2c-dcf689e3740a,Laurie Rivera,28,Mexico,Laptop,1381.7,2,2024-03-29,2763.4
+2cf24f06-72ba-45df-a79c-4391ee796cc9,Raymond Allen,72,Mexico,Phone,425.99,5,2025-11-15,2129.95
+4bb759ec-337a-40c8-8a12-376ca2706ed7,Alexander Bell,40,Turkmenistan,Laptop,528.56,5,2023-12-27,2642.7999999999997
+f6733c4b-cd2d-4450-b65a-fa2dc6679164,Eric Figueroa,49,Greenland,Headphones,914.78,1,2024-06-09,914.78
+ad80a4f4-450b-46c5-91ac-e1056e0e099e,Andrea Doyle,75,Netherlands,Tablet,946.8,4,2024-11-18,3787.2
+0b0a7b15-eda9-44a7-aecf-1d49459a1d5d,Debbie Steele,55,Ukraine,Laptop,218.21,5,2024-08-12,1091.05
+f44b8a90-eb44-404a-b947-721a05214b0b,Jasmin Spencer,46,Ecuador,Headphones,1362.55,2,2025-08-06,2725.1
+41013d66-3a57-4955-8835-711cedb0566d,Thomas Rose,53,Malta,Laptop,1083.5,1,2024-12-31,1083.5
+939108a1-d3bc-4c8c-99a6-6595d857cd94,Shawn Ford,47,Djibouti,Phone,656.8,4,2025-06-19,2627.2
+7c7853c4-a841-4a58-b83a-720b9ebe211c,Javier Padilla,36,Bhutan,Headphones,68.89,3,2024-01-07,206.67000000000002
+90cd781b-1b13-4c2d-b049-cfc4039fcf4c,Luke Hammond,29,Egypt,Tablet,1413.21,4,2025-04-07,5652.84
+77afef51-82ba-421e-a28a-ae3ae25a67dc,Brian Villegas,45,Saint Helena,Tablet,1130.77,3,2025-08-22,3392.31
+193e6a7a-8bf0-4bbe-bab7-1afc8276ce77,David Moore,45,Bulgaria,Headphones,879.8,4,2024-11-22,3519.2
+0ee873a4-980b-4d85-973f-02e370f40cd3,Ashley Thompson,18,Micronesia,Phone,486.46,2,2024-12-24,972.92
+aaacabb0-dd94-48f2-8943-7bb6e3c86f8f,Michael Cochran,34,Liechtenstein,Tablet,104.77,4,2024-07-07,419.08
+d060ac48-9025-458c-a897-9cd482b3aca7,Laurie Wilson,48,China,Headphones,1142.6,3,2024-06-19,3427.7999999999997
+5e7b8607-7d30-4fd1-9245-b20db88fec7c,Emily Bates,27,Guyana,Laptop,294.31,5,2025-04-01,1471.55
+221fa5c4-16d0-4816-9059-9df2e0b91cd8,Lauren Coffey,69,French Polynesia,Headphones,1086.35,4,2025-06-03,4345.4
+23b25c4d-1a48-4838-91db-c4fcd4a865a3,Chloe Brock,26,Eritrea,Monitor,623.28,4,2024-02-07,2493.12
+2469ea45-52c0-45bc-adfb-73b3977f70ca,Natalie Pugh,41,Cambodia,Laptop,658.55,2,2024-07-03,1317.1
+faa2b764-9e82-4fc8-be7a-7c43306b4a86,Tara Walters,68,Senegal,Headphones,700.01,2,2024-10-20,1400.02
+984b845a-c0db-4232-a9cc-c72f1f42a633,Connor Hoffman,47,Gabon,Headphones,688.61,5,2025-09-24,3443.05
+7c0bd5c6-aa95-49c9-b6f0-4fc42f927bc4,Michelle Strong,60,Albania,Phone,1352.66,2,2024-10-03,2705.32
+cc165eac-ba03-4e61-bc8d-366860ba9987,Melanie Russell,60,New Zealand,Phone,483.8,2,2024-05-06,967.6
+5caaca92-4d59-43d8-9b73-7c8d456041c0,Nicholas Trujillo,26,Guernsey,Laptop,952.23,2,2024-03-10,1904.46
+7bfd9d0f-0087-49ee-9cc3-93b46459fb6e,Suzanne Mckee,72,Iceland,Phone,682.23,3,2025-02-22,2046.69
+8f89d725-6345-45be-88f5-afe12730cff0,Mrs. Kimberly Adams,55,United States Minor Outlying Islands,Tablet,1057.84,1,2024-08-05,1057.84
+1a26ad96-da98-4760-a559-0ee4e134b0e2,Matthew Howard,44,Finland,Tablet,673.89,1,2025-02-27,673.89
+10e60024-d84c-4b90-8d5f-f2d4804a228a,Monica Benjamin,49,Ethiopia,Tablet,429.84,4,2025-02-01,1719.36
+a6cf62cd-2aca-4811-80eb-f1c6b1c3fab9,John Harvey,42,Nauru,Tablet,942.06,5,2025-03-05,4710.299999999999
+2681d72f-749c-4e87-80d9-7e0a15f4b279,Michael Murphy,61,Angola,Monitor,1384.44,3,2023-12-26,4153.32
+7721572a-1d47-4a16-9390-b1d5cc99470d,John Schmidt,51,Hong Kong,Monitor,140.12,3,2024-11-26,420.36
+8d7da9fd-b88e-4507-80cf-795eeee056a6,Jason Richmond,30,Pitcairn Islands,Monitor,237.89,5,2025-04-24,1189.4499999999998
+8d1560dc-14c4-412e-8b30-dc77ec160b43,David Jones,52,Turkey,Tablet,1354.23,1,2025-11-22,1354.23
+1c0bed0a-6556-4b9e-94f8-fa0002006982,Michael Wilson,43,Mauritius,Monitor,1211.39,5,2024-01-29,6056.950000000001
+4f7a5999-577a-4dc8-a9cf-f925414ea4b4,Jimmy Lowe,30,South Georgia and the South Sandwich Islands,Headphones,1472.89,1,2025-11-12,1472.89
+7060894d-8b20-4361-89cf-ba999e1301b1,Paul Reynolds,57,Singapore,Laptop,330.09,5,2025-10-05,1650.4499999999998
+42d642cd-bd55-4b10-a5bf-fb1f4087dd54,Lauren Brown,43,Syrian Arab Republic,Monitor,501.44,5,2024-03-29,2507.2
+d4f2ec35-6eaa-4ebb-959f-7fdc5069416e,Katherine Wise,49,Lithuania,Tablet,647.61,1,2023-12-20,647.61
+45637508-fbe0-43fa-ab64-60f4dc2d42b1,Cindy Anderson,48,Algeria,Laptop,259.26,1,2025-05-19,259.26
+5c4853b3-3bf1-4aeb-8128-2f02e367a209,Megan Fletcher,72,Tajikistan,Headphones,1444.34,5,2025-06-22,7221.7
+b3438336-3899-48b6-b8b0-83ff9108390b,Susan Allen,34,Iceland,Headphones,487.21,3,2024-09-21,1461.6299999999999
+d541a9d1-da45-49cc-99ed-c36f99bf945a,Natasha Small,21,Iran,Laptop,662.71,1,2024-12-14,662.71
+82ae5e32-c224-4d4a-90c0-74772709ca03,Laura Mathis,41,Russian Federation,Phone,718.51,5,2024-11-20,3592.55
+4076cfec-23d9-47ef-ad47-66fd6eaf960d,Caroline George,29,Libyan Arab Jamahiriya,Tablet,160.83,1,2023-12-16,160.83
+286e6df2-f7ba-4f2c-a4f2-a5bda62391d9,Teresa Martin,63,Bahamas,Phone,695.88,5,2023-12-23,3479.4
+33443d8a-f33d-4a94-8d72-4d8b26dd816c,Elizabeth Ford,50,Tonga,Tablet,571.7,5,2025-07-22,2858.5
+0c65dc02-c39b-42a1-9973-048a5f11385c,Howard Marshall,42,Barbados,Tablet,1103.77,4,2025-07-10,4415.08
+56c72a59-4d93-406b-ac4b-5b0a37fa9ce0,Melissa Kramer,59,Monaco,Laptop,510.96,2,2024-09-05,1021.92
+087641a1-a009-4e96-b99e-a10f648321ed,Lisa Johnson,69,Sudan,Monitor,972.84,3,2024-08-08,2918.52
+3ed4b6de-f1be-4978-a95e-163f6a045bb4,Mr. Raymond Guerrero,54,Saint Lucia,Laptop,1417.47,2,2024-08-15,2834.94
+1389560f-8daa-4a63-9055-5041c200e601,Christopher White,64,Azerbaijan,Laptop,298.82,3,2025-01-20,896.46
+9b032ff2-3ac9-4c6a-a2be-9b710d3862c9,Dr. Wendy Snyder,38,Yemen,Headphones,873.57,1,2024-06-15,873.57
+f719a2e2-22b6-4172-8aac-0b45dfc418c5,Melissa Lawson,58,Finland,Headphones,870.79,2,2025-09-21,1741.58
+322b5ba6-8e2b-4978-9ff0-f05fd97844a8,Mark Wheeler,69,Sierra Leone,Laptop,978.11,3,2024-01-13,2934.33
+5eedeed2-6fce-4816-bd76-87d906a8c662,Jonathan Rodriguez,41,Mozambique,Laptop,1245.58,2,2025-10-04,2491.16
+434cb040-dd04-4503-a64f-4035c3896976,Kristy Carpenter,74,Romania,Headphones,580.75,3,2025-04-14,1742.25
+79cf8184-f1ed-41c6-9852-6ef6bd07ddf5,Christian Johnston,20,Bahamas,Phone,1463.43,5,2025-08-30,7317.150000000001
+cd5bdd16-cfbf-4d9c-b746-cb2eb05708ca,Roger Perez,69,Qatar,Laptop,877.11,4,2025-11-16,3508.44
+b8e27925-2607-4b0a-9afe-0e53d345a058,April Evans,68,Montenegro,Phone,1191.22,5,2024-12-19,5956.1
+c20301b3-3918-4357-b4d5-b1caa61be5ba,Tina Harmon,65,Morocco,Monitor,150.35,4,2025-08-25,601.4
+5686769a-2de2-4db7-9cc1-50bfa96035a6,Rickey Stone,35,Netherlands Antilles,Monitor,1390.72,5,2024-07-19,6953.6
+681c141b-907f-45e6-af62-09a3f8a0bd9d,Ronald Gross,48,Panama,Laptop,517.3,5,2024-08-20,2586.5
+fde2e973-058a-4fba-994c-b1df4c78df03,Melvin Morris,61,Bolivia,Phone,1347.2,1,2024-09-01,1347.2
+6649d2f0-2137-4262-9ec9-311840a4be8a,Christopher White,32,Slovakia (Slovak Republic),Phone,823.98,4,2024-09-20,3295.92
+04d108c6-0ad3-4743-ad95-939aafad40bb,Dr. Stephen Cline,34,Estonia,Tablet,575.45,3,2025-08-03,1726.3500000000001
+3399e1b3-2eef-45a3-9a22-a89c38a90cfe,Cheryl Walker,52,Christmas Island,Phone,442.65,1,2024-03-04,442.65
+10ddefa4-030f-4198-a457-ae751a442696,Julie Ellis,61,United States Virgin Islands,Monitor,1180.39,4,2025-05-24,4721.56
+fd238e8b-3387-4700-ab8e-f5dd153d58e0,Aaron Tate,61,Antigua and Barbuda,Phone,1271.32,4,2024-09-08,5085.28
+0aeec25c-e03f-4c32-bebe-225bb758ac40,Diana Gallagher,39,Latvia,Laptop,1305.33,5,2024-06-04,6526.65
+8ab08195-4a9f-486d-864f-497b58609b6a,Willie Allison,42,Mali,Monitor,625.43,5,2025-05-29,3127.1499999999996
+e57a0e94-8d74-4bf5-876f-1fa25bbbbe0e,Stephanie Ashley,71,El Salvador,Phone,1178.87,5,2024-03-17,5894.349999999999
+7ac8e42b-87b2-4e69-bba7-2b1cdd5ac29c,Michelle George,34,Myanmar,Tablet,707.97,1,2024-06-19,707.97
+727343da-890f-4714-9b18-415254764188,Jose Hall,28,Andorra,Laptop,201.31,3,2025-10-23,603.9300000000001
+9e0f6788-3dd6-41b6-ad8c-3e4ff9a85703,Teresa Forbes,35,Saint Helena,Monitor,528.54,2,2024-04-27,1057.08
+cdfc50e6-be73-4338-9d46-fb097efb907f,Samantha Anderson,55,Lithuania,Monitor,1214.03,4,2025-05-08,4856.12
+6aeac340-0123-4cd7-9dc0-9a126f0c3932,Lisa Berry,29,Monaco,Headphones,58.81,3,2024-08-30,176.43
+e2e6e04c-72d3-4a43-9021-b656c9699c1b,Shelley Kemp,20,Congo,Tablet,268.11,5,2024-01-11,1340.5500000000002
+797c45b8-ea66-4df4-9925-0105033ab534,Casey Perkins,19,Hungary,Laptop,1271.13,2,2025-08-16,2542.26
+204989c1-7d55-4eba-accf-6914e4ef530e,Aimee Ramos,71,Czech Republic,Headphones,758.54,4,2025-06-19,3034.16
+20f7356b-ccfd-4c93-bf63-ba6e73534d1f,Stacey Bush,57,Guyana,Laptop,1233.39,3,2023-12-21,3700.17
+095c4b05-092e-4510-b73f-4e8a23e1948c,John Cooper,30,Togo,Phone,1475.91,4,2025-06-26,5903.64
+6fec08e2-6be4-4ccf-9aa1-53ac06c90a04,Rita Snyder,48,Christmas Island,Phone,593.54,4,2024-02-03,2374.16
+c0363b9b-eaa6-4b7e-b13f-f8643633bbbc,Timothy Conley,44,Portugal,Laptop,100.31,3,2024-02-13,300.93
+4d4551bf-9827-484e-8563-d7e0a7303063,Holly White,70,Austria,Headphones,165.43,5,2025-03-22,827.1500000000001
+6e15dc6e-34d1-4328-9ef4-4a260a10e5ad,Charles Jones,39,Guyana,Tablet,378.35,4,2024-02-28,1513.4
+aea2090f-e201-4273-bbec-1b683e87e9cd,Heather Jordan,55,Macao,Phone,647.82,2,2025-03-18,1295.64
+e78e62d3-712f-4acd-b954-66e75124bc91,Antonio Brooks,25,North Macedonia,Laptop,830.76,3,2024-11-04,2492.2799999999997
+84b3002a-72db-4472-b296-b2fdd5e89450,Bethany Ryan,58,Brazil,Headphones,731.53,1,2025-09-22,731.53
+4b710aee-9e74-4681-971e-37360fe2da66,Victoria Arellano,46,Palau,Headphones,1022.13,1,2024-10-28,1022.13
+ed994502-b5bd-4d62-a116-da633ed66f34,Ryan Davis,66,Cocos (Keeling) Islands,Tablet,550.72,5,2025-08-08,2753.6000000000004
+c5c20742-7110-432a-b5dc-096863aa6673,Trevor Patton,27,Tonga,Laptop,251.23,4,2024-08-02,1004.92
+8357ca4b-6a4c-4bd7-ad39-d5aae9cfbc9f,Barbara Hernandez,51,Wallis and Futuna,Headphones,766.91,3,2025-01-17,2300.73
+b2ba13f6-96df-41f9-a9ea-b20dca91811c,Christopher Jones,74,Nauru,Laptop,53.79,4,2024-02-28,215.16
+f882bf6f-ce6b-40bb-b98d-8848ce62abac,Donna Miller,59,Egypt,Tablet,667.1,1,2023-12-16,667.1
+69848a5c-150a-4ea9-a604-6f8f58ee527e,Chelsea Martin,25,Lesotho,Headphones,697.8,4,2025-08-05,2791.2
+0cc0f93d-5913-4b15-a2d2-c1a8c702080a,Terry Simon,22,Jersey,Phone,968.86,4,2024-09-27,3875.44
+5fcf547c-a4ef-4524-802d-cc5899c7290a,Nicole Burgess,60,United States Minor Outlying Islands,Tablet,559.43,1,2024-01-26,559.43
+7029d38c-262b-430e-9a70-3279e63a474c,Lindsey Sullivan,39,Oman,Monitor,1087.79,1,2024-08-21,1087.79
+2891b22c-a8b5-4869-acee-5a7cc1768345,Anthony Marks,28,United Kingdom,Laptop,535.76,4,2025-10-06,2143.04
+b77a99e5-963e-40bd-8b57-f8143c15d936,Stephen Osborne,55,Thailand,Phone,1035.9,1,2025-01-27,1035.9
+c29eb606-8d2d-42a8-b947-65519e2b80d3,Elizabeth Rubio,67,Uzbekistan,Headphones,1417.87,4,2025-07-01,5671.48
+8f6a584e-65c2-4fe8-a28f-9bc74398cc2b,Patrick Hensley,31,South Georgia and the South Sandwich Islands,Tablet,412.27,3,2025-09-28,1236.81
+66335a89-f314-423a-9c23-6d730f8d8e95,Gary Scott,35,Switzerland,Headphones,1208.61,4,2023-12-17,4834.44
+69920592-a3a9-429c-b01c-988e3b877619,Randy Wallace,41,Puerto Rico,Monitor,1055.92,4,2023-12-13,4223.68
+544788ef-53f0-4a9d-b508-d6c6b6cbd41d,Rebecca Velasquez,32,Guadeloupe,Monitor,605.46,2,2024-06-24,1210.92
+c3340fd2-7da8-4cd8-b857-cc7d627aaf79,Joseph Duncan,49,Saint Barthelemy,Laptop,1442.4,4,2024-08-14,5769.6
+6c1a32a9-3c4b-4e04-bda7-f1c1b07d3897,William Romero,32,Czech Republic,Phone,764.41,2,2025-08-08,1528.82
+1e558ea8-f7fe-4ae3-991a-9bffbaad704d,Michael White,56,Sweden,Phone,270.16,3,2024-02-22,810.48
+46f42d16-6df5-44dc-8d96-a285ffb8573b,Terry Harris,57,Japan,Headphones,1462.11,1,2025-03-06,1462.11
+70c3887e-d7f2-43e9-a7f4-2d7365c4e2b1,Rachel Wood,64,Sudan,Phone,240.53,3,2024-08-14,721.59
+5243dbcc-5d36-4e4c-8976-b98593f2b607,Ryan Rivera,60,Venezuela,Tablet,978.07,2,2024-03-26,1956.14
+96ecbf90-0467-4af5-a450-81b99b19a55c,Michael Mathews,21,Wallis and Futuna,Monitor,94.26,3,2025-09-18,282.78000000000003
+c53a4e53-68b0-42b5-bc25-8be45053a348,Dakota Hughes,24,Antigua and Barbuda,Monitor,260.15,3,2024-03-09,780.4499999999999
+e6d40d7e-848f-4792-b9dd-9e849efa0fb6,Alicia Young,57,Nepal,Laptop,949.93,5,2025-06-28,4749.65
+11096bf3-36f1-41bb-85e1-9b10b146724c,Mark Fischer,66,Belgium,Phone,145.47,5,2025-03-26,727.35
+2c8292c6-8e78-4327-b01b-52741bc2440e,Mrs. Cindy Bradford,69,Fiji,Laptop,223.34,1,2024-05-08,223.34
+0f7ea949-20b1-49fa-beb8-864cca77bab8,Bobby Smith,63,Saint Martin,Laptop,135.02,4,2024-04-21,540.08
+18ec76b5-2531-4605-9442-85c374348513,Christopher Lewis,74,Rwanda,Tablet,442.5,5,2024-01-09,2212.5
+19b6b1ec-80c5-438f-a5e3-10f4c3c6a033,Caitlin Howell,57,United States Minor Outlying Islands,Laptop,92.99,4,2025-07-12,371.96
+7f768742-f1e2-4342-a4ac-c40a497f45e8,Lori Maldonado,53,Eritrea,Tablet,51.21,4,2024-01-12,204.84
+92763d36-5b1b-44a5-83d2-c7b22fdd6792,Erin Miller,41,Taiwan,Monitor,507.27,1,2025-08-09,507.27
+259b791f-5747-4360-b400-9b74ce12da5c,Denise Hansen,56,Egypt,Tablet,633.54,1,2024-10-04,633.54
+ca261922-606b-47f5-ad10-0fecc5ca9d8b,April Mitchell,74,United States Minor Outlying Islands,Tablet,896.37,5,2024-12-15,4481.85
+4c2d1a96-50f1-4643-8774-c079ea1af116,Jacqueline Ortiz,63,Malaysia,Phone,315.38,5,2024-03-12,1576.9
+f4518dda-f339-4540-8de7-43b4aa7858e9,Tina Scott,57,San Marino,Monitor,226.53,3,2025-02-21,679.59
+05059d51-8d22-45a6-97a9-ae3dc88b0022,Lauren Roberts,28,Gabon,Headphones,66.15,3,2025-11-05,198.45000000000002
+e891ba3f-e852-4ad1-9942-e97ca3743ad8,Ashley Williams,19,Netherlands,Headphones,1359.98,2,2025-10-17,2719.96
+b3a5ade0-fa66-4770-adc3-210397d38d79,Kayla Johnson,44,Switzerland,Tablet,491.48,5,2025-03-05,2457.4
+e812f750-3da0-48fc-9d31-b274eb4a99d3,Jessica Graham,70,Germany,Headphones,746.91,2,2024-03-21,1493.82
+d2bc455b-93c3-47f2-869a-5c3877e9342d,Brooke Owen,38,American Samoa,Tablet,1048.92,3,2024-02-07,3146.76
+dbfd0cec-d449-4edd-869d-a88a5c53ca3f,Ricky Spence,20,Wallis and Futuna,Laptop,1477.43,3,2025-10-06,4432.29
+e1d42dcd-bb71-48ba-aaea-abff878d845f,Dylan Davidson,31,Korea,Phone,1308.73,5,2025-07-27,6543.65
+2936e9d5-422c-4a43-b824-98b49ad92126,Melanie Powers,26,Taiwan,Tablet,132.72,5,2024-01-16,663.6
+622dfb6e-bd36-4552-8e6b-1567f1f3aab4,Julia Meyer,44,Guinea,Laptop,735.02,5,2024-07-19,3675.1
+17897e40-50be-432d-9860-84cd0940aa97,Jasmine Jones,49,Mauritius,Headphones,151.12,2,2024-12-01,302.24
+23a982d5-06ed-47d6-bcc4-4376508eac92,Jessica Wolf,24,Namibia,Monitor,466.79,5,2024-11-03,2333.9500000000003
+e7f62ba9-d296-4e8a-bd31-8235ad2d1965,Kaitlyn Anderson,62,Palestinian Territory,Headphones,748.39,5,2025-05-17,3741.95
+c1efe945-b171-442d-a86f-9962e6e5f558,Alan Hudson,28,Guinea,Monitor,975.65,2,2025-12-07,1951.3
+da21d3f4-61a6-4b52-8a17-0ce61766d8cc,Stephanie Schroeder,75,Reunion,Tablet,449.5,4,2024-05-03,1798.0
+63a6cdf9-04d4-4b70-b2c0-4d476b0cc4b9,David Garcia,44,Canada,Tablet,402.11,5,2025-11-25,2010.5500000000002
+6b338028-6ce3-4078-800a-d6d1fc5aedc1,Danielle Williams,44,Bahrain,Headphones,144.98,2,2023-12-25,289.96
+e817fa8b-5ad9-4cee-b13e-3465658aab7b,Kimberly Parker,68,Serbia,Phone,1450.8,5,2025-10-04,7254.0
+fa66d971-0488-44f8-80ee-2f947b00abc5,Javier Chaney,52,Moldova,Laptop,852.12,5,2025-01-15,4260.6
+d07386ff-7623-4960-b4d3-c878820b18e3,Manuel Ramirez,61,Malaysia,Monitor,1418.1,1,2024-11-15,1418.1
+6fea91a0-6cdc-4478-9cb7-b5c100b3285a,Robin English,56,Kazakhstan,Phone,1036.21,3,2025-08-02,3108.63
+531725c2-ead4-4840-9f0f-2011c7449ab1,Paula Rodriguez,41,Kuwait,Monitor,679.77,2,2024-04-13,1359.54
+121698dd-ba5b-45f5-86dd-0d35bc78c077,Nancy Brown,65,Central African Republic,Laptop,1473.16,1,2023-12-25,1473.16
+aa1f8e2e-0a83-49ee-9c5c-d0b9c64c6944,John Woodward,43,Svalbard & Jan Mayen Islands,Monitor,1088.55,5,2024-08-08,5442.75
+fad818ae-86a8-4a7a-83b1-b14920e7d4da,Mercedes Carpenter,34,Mexico,Monitor,351.9,1,2025-09-20,351.9
+cb5d953d-4f48-4626-88f6-763d00c730d5,James Weaver,52,Liberia,Tablet,1164.59,5,2025-08-20,5822.95
+095a12ec-2bb8-46ff-8478-3f9829bc1026,Catherine Stone,73,Albania,Headphones,82.86,4,2023-12-19,331.44
+fc9d680c-1cbf-47ff-b15b-9d0106b53fef,Jacob Williams,37,Dominica,Laptop,614.32,3,2024-09-14,1842.96
+23b76eba-6c28-43e9-96cf-dcd295262f67,Crystal Dennis,36,Japan,Phone,1069.91,5,2025-01-23,5349.55
+cf29420f-b00b-46c9-84e4-d8c3d3b3ae52,Amy Dunn,32,Uruguay,Headphones,861.68,2,2025-04-12,1723.36
+35c4dc99-650f-46ab-b746-cecec5f73fe0,Curtis Phillips,27,Switzerland,Phone,668.81,3,2024-04-12,2006.4299999999998
+a5642101-fc7e-47fb-a845-2d6c7942e620,Katherine Ramos,27,Serbia,Laptop,438.35,1,2024-03-14,438.35
+c25b842a-1a40-497f-88dd-6ffdbc512827,Jennifer Powell,38,Georgia,Phone,1227.77,1,2024-01-02,1227.77
+5ab1d216-d3cf-4792-8577-8335d169c0e7,Sue Bowman,54,Equatorial Guinea,Monitor,385.37,5,2024-09-25,1926.85
+40806451-a021-43fe-8da7-27f518e96f0a,Elizabeth Horton,45,United States Minor Outlying Islands,Headphones,236.34,1,2024-05-31,236.34
+1f9c55c2-07ec-4034-a578-bda2468458ed,Kayla Smith,48,Vanuatu,Phone,1044.22,3,2025-04-04,3132.66
+ad194708-717f-4fcb-95e1-fce141870b15,Kenneth Hickman,24,Japan,Headphones,696.04,4,2024-04-04,2784.16
+eda8da4d-42b2-4613-a514-06a954f6b515,David Acosta,24,Botswana,Monitor,165.7,4,2025-10-23,662.8
+22c4a1b9-3268-49df-9903-d612b7d6f71c,Darren Green,38,Ecuador,Laptop,1170.09,3,2025-06-07,3510.2699999999995
+261e58f8-a4c9-47ff-99e7-ab9e6b4e5dcc,Alexis Bates,42,Saint Barthelemy,Laptop,1492.79,1,2024-01-02,1492.79
+e5322bc5-4698-4f3f-9859-e4671484a7da,James Mccoy,51,Zimbabwe,Monitor,664.33,5,2024-09-26,3321.65
+f833bae9-8980-48df-8a61-5d4425ff1cf4,Linda Martin,38,Mozambique,Headphones,486.84,4,2025-09-26,1947.36
+ff9c37a0-bd47-4b8b-aab4-54a9b7b28367,Heidi Hurley,73,Tokelau,Headphones,251.66,2,2024-10-12,503.32
+6f12a9a9-c45b-4510-b5b4-804dab26da30,Lindsay Lam,24,Cyprus,Headphones,1404.57,2,2024-04-11,2809.14
+88bac38c-2452-4bf9-831e-3261474e53e8,Ronald Parks,39,Guyana,Headphones,557.72,2,2024-09-02,1115.44
+1f51c919-8a87-4cb8-8ea2-4c73fff8ab29,Austin Potter,26,Uruguay,Tablet,1420.17,1,2025-07-22,1420.17
+4b734d67-97c2-4913-b5b4-1a5e90124bcf,Linda Jones,61,Saint Lucia,Tablet,793.06,2,2025-04-15,1586.12
+877c1993-a327-4ebd-8174-61546ade5691,Pamela Washington,32,Russian Federation,Headphones,1262.58,5,2025-02-15,6312.9
+e51b9967-df77-485a-94dd-be960fbb2527,Terry Burnett,67,Austria,Phone,1297.06,3,2024-08-24,3891.18
+180651d5-de1f-4f01-8d68-2010c79560c2,Stephen Hughes,48,Guinea,Laptop,487.29,5,2024-04-17,2436.4500000000003
+4e5e051b-abb5-4e0c-9df7-c4fb740c28f6,Matthew Baxter,38,Albania,Phone,595.51,2,2025-09-30,1191.02
+da89bc6d-987c-4478-a7a9-3329ddfcaf14,Brittany Russell,42,Gabon,Laptop,349.11,4,2025-01-07,1396.44
+248c5556-1a64-4a6b-b7b1-df9d777deb50,Megan Weber,34,Mayotte,Laptop,1227.58,5,2024-10-18,6137.9
+4fc7f2bd-e7f0-4435-a878-50cb232127fb,Veronica Chen,37,Kiribati,Tablet,506.1,3,2024-03-01,1518.3000000000002
+f2569c20-96b5-4e09-9cce-c9b24b1c78d6,Heidi Riley,52,Myanmar,Laptop,1099.61,5,2024-03-01,5498.049999999999
+2595fa80-80f5-494a-8dbe-fd47b5b87de7,Chase Silva,21,Sao Tome and Principe,Monitor,867.0,4,2025-07-26,3468.0
+6cd5075c-dec7-43d4-93ce-66e2e18c0a85,Kenneth Lopez,56,Liberia,Laptop,228.38,1,2025-07-17,228.38
+95cd8fad-77c4-469c-8d7f-f8ef721d02ed,Regina Welch,72,Timor-Leste,Phone,471.29,1,2024-04-07,471.29
+62e52ff0-a7e1-45a7-aca0-39ec4d717fd2,Louis Craig,21,Svalbard & Jan Mayen Islands,Laptop,787.57,3,2024-04-18,2362.71
+2e3d8d6f-367f-4aca-a03e-f6cb14a2874c,Tonya Hooper,67,Haiti,Monitor,206.55,5,2024-05-04,1032.75
+640e75c9-4b1d-4bf1-8544-1460763bba03,Andrea Cain,54,Ukraine,Phone,791.64,1,2025-02-07,791.64
+34726357-8796-477f-8461-da1591420376,Gregory Bush,47,Mayotte,Tablet,540.84,2,2025-01-16,1081.68
+85748f79-2246-4494-8934-0b65f5f19b73,Denise Hoffman,59,India,Headphones,240.87,2,2025-01-12,481.74
+b647818e-6786-4b6a-9a12-b49017ee8c69,Susan Carpenter,25,Oman,Tablet,233.53,5,2024-09-23,1167.65
+dc1491dd-c162-406c-bf56-2e7c71bb33ff,Steve Mason,29,South Africa,Laptop,439.27,4,2025-06-03,1757.08
+e80a3a30-431e-4312-84f0-e718b027b0ab,Michael Wright,48,Taiwan,Phone,801.18,1,2025-08-06,801.18
+b04befc6-74cc-4f7c-9b5c-cd434be64d66,Richard Sandoval,30,Taiwan,Headphones,112.61,3,2024-12-22,337.83
+cc6a1051-1384-40a9-b01e-4b91a9cab91b,Brett Lawrence,56,Poland,Laptop,184.63,1,2025-09-05,184.63
+179b153b-f2c1-46fa-8f76-eed233af9594,Anthony Floyd,40,Monaco,Tablet,105.66,5,2024-09-14,528.3
+da08f977-d5b2-4eb5-abd0-a35a6a97fb08,Jeffrey Martin,58,El Salvador,Headphones,318.14,4,2025-06-09,1272.56
+d0d4c501-5b5d-4c88-bde3-610866497bf4,Kim Kline,35,Tonga,Headphones,279.64,1,2024-11-29,279.64
+cb9a9278-daaa-4c8f-a603-2d701e168b0b,Johnny Scott,40,Guadeloupe,Phone,1385.77,5,2025-11-16,6928.85
+43afe32f-e34b-46f8-ac23-db4c2b499c45,Stephanie Lamb,23,Cape Verde,Phone,720.11,1,2025-04-12,720.11
+dc1e34be-8699-4542-9e59-e37139569245,Annette Brown,69,Romania,Laptop,543.11,3,2024-10-16,1629.33
+78840477-dc69-49d1-b536-047dfb170f0c,Larry Goodman,25,Israel,Phone,1139.67,1,2024-06-06,1139.67
+d4ace522-a0c3-4c60-9fed-f4a4137931ee,Nicole Dixon,20,Bangladesh,Headphones,355.47,2,2025-10-20,710.94
+de93cf7f-0e6b-4f84-b3a1-94a8e3209b84,Danielle Smith,26,Tunisia,Headphones,579.44,5,2025-11-04,2897.2000000000003
+d2f26c10-c21c-46b0-b391-710f27f1b1bb,Jeffrey Scott,29,Gabon,Tablet,1490.82,1,2025-12-06,1490.82
+eeff0c90-4ad4-4db6-ad6f-e404b74386e9,Sheri Hawkins,37,Chad,Laptop,136.3,1,2024-07-07,136.3
+183106b4-6258-4673-99cc-c01ec7f37c3b,Shelby Ponce,69,Tunisia,Headphones,356.64,3,2024-04-14,1069.92
+9e7763ed-9e89-4fd5-b405-f54cb5ae3838,Douglas Humphrey,39,Cape Verde,Headphones,1249.9,1,2024-04-12,1249.9
+23d75311-ae5f-4cb3-a53d-109da294a734,Jodi Brown,33,Bangladesh,Tablet,1063.07,5,2024-03-24,5315.349999999999
+85594a1c-c9a0-45b4-b91f-c777d95e2034,Jessica Casey,30,Mali,Headphones,419.23,4,2024-12-10,1676.92
+9558418e-9f8a-4a08-aff8-82837b6dd17b,Kathleen Norris,53,China,Phone,505.11,1,2024-09-05,505.11
+69ff14aa-daad-425b-9884-e297e376fcfd,Kelsey Ruiz,23,Montserrat,Laptop,284.35,2,2023-12-28,568.7
+01785c4d-4d33-478d-a4db-782c39f80947,Cindy Thompson,36,Cote d'Ivoire,Headphones,1305.35,2,2025-09-29,2610.7
+c31cf790-fdea-4f02-8aca-8d82a45b40e7,John Costa,25,Antarctica (the territory South of 60 deg S),Headphones,859.12,4,2025-11-13,3436.48
+92d3ddd7-23b9-48c6-9edd-99fe041dc202,Daniel Watkins,44,Sudan,Headphones,1488.08,1,2024-10-28,1488.08
+dc0862d7-714c-4630-a587-121b4919ec83,Natasha Hale,20,Japan,Laptop,1303.28,3,2025-10-02,3909.84
+045ceae7-e74c-4a4f-b169-904c3d3ce973,Susan Gonzalez,71,Burundi,Monitor,1259.99,2,2024-10-18,2519.98
+a3c47f96-a34d-42a7-920c-be67f324769e,Ryan Singh,25,Cocos (Keeling) Islands,Tablet,82.91,5,2025-01-02,414.54999999999995
+c6dcdfcd-b1ca-4913-818b-695c1082f303,Jennifer Roberts,75,Bermuda,Headphones,1436.92,4,2024-01-29,5747.68
+cdda2498-f684-4790-a263-aeb980f6a38f,Nicholas Wright,66,Israel,Tablet,1387.97,1,2024-01-08,1387.97
+88721433-228f-43aa-a15b-f2377d84d305,Jonathan Graham,75,United Arab Emirates,Phone,790.98,4,2025-02-19,3163.92
+f3516ce5-94b1-4fce-86f1-7c6fefab36c0,Diane Johnson,58,Equatorial Guinea,Headphones,115.52,1,2024-12-06,115.52
+72116f7a-b89a-4a1f-af08-ca50f3177742,Michael Erickson,59,Solomon Islands,Phone,1098.39,1,2024-12-21,1098.39
+6e72d844-f797-41aa-bbda-8a4988f5a32c,Melissa Blanchard,22,Jordan,Phone,727.09,4,2025-03-10,2908.36
+71843829-4dd1-4217-9259-9103a0704d2e,Tonya Frank,60,French Guiana,Monitor,933.18,2,2024-11-13,1866.36
+20c094e5-cc0b-46ee-9c44-a48a11753578,Matthew Long,24,Djibouti,Monitor,1114.4,1,2025-12-01,1114.4
+94d7f087-33c5-4c97-baa1-ba8bb4138456,Lindsay Garcia,46,New Caledonia,Monitor,397.38,5,2023-12-14,1986.9
+d6186d84-0923-4cdf-846e-cf0afa5cf04d,Chelsea Martinez,71,Costa Rica,Phone,539.11,3,2025-03-14,1617.33
+83b7584a-9a41-4fa7-98cf-893b0d0c40d8,Marie Black,25,Senegal,Laptop,1024.33,5,2024-01-20,5121.65
+8b7f4771-0c14-46ad-a380-57e4a61c2069,Joshua Watson,45,Colombia,Tablet,559.07,2,2024-07-29,1118.14
+6bcfac96-ac09-4db5-972f-fae319c2def9,Benjamin Nguyen,56,Norfolk Island,Laptop,1083.0,5,2025-02-16,5415.0
+07656be4-919e-4208-a6da-55e0f842f49a,Robert Weber,64,Serbia,Headphones,619.32,1,2025-09-10,619.32
+536ad25d-064b-443f-8f56-53f34e12e3b3,Laura Weaver,33,Western Sahara,Tablet,1295.17,4,2025-01-08,5180.68
+90ae1ce6-fc5b-4807-aa12-c019e47d5879,Dominique Phillips,23,Netherlands Antilles,Tablet,746.47,4,2024-07-25,2985.88
+90ed8e79-bd72-4ce4-914c-be74487dffa8,Amy Baker,35,Slovakia (Slovak Republic),Laptop,1022.27,3,2025-09-15,3066.81
+79a31bd3-7165-47ac-9367-cd4c84dcdf5b,David Vaughn,58,United Arab Emirates,Headphones,243.14,3,2024-09-17,729.42
+e14e5a73-a249-40d4-89de-c4737122149f,Melissa Jordan,55,Netherlands,Tablet,1208.14,4,2024-08-28,4832.56
+b7d26a89-8930-4260-85ac-e0dc15decf71,Christopher Thornton,38,Swaziland,Tablet,783.53,3,2025-08-10,2350.59
+3b6f8d68-16ea-4e24-bd77-d76665aa60b0,Jay Marshall,23,Faroe Islands,Laptop,665.51,4,2025-10-26,2662.04
+3b080136-496d-4197-8839-b15d9337ef4e,Nancy Durham,72,Ethiopia,Headphones,314.6,5,2025-05-04,1573.0
+a3a0e19a-ad3f-4aea-92f7-730a6487b0b2,Adam Hoover,64,Tonga,Headphones,279.89,1,2024-12-10,279.89
+9015d8d5-c329-4a5f-b772-2b9a399fd24b,Patricia Wallace,61,Benin,Laptop,840.34,2,2025-03-11,1680.68
+d41d79fe-de2e-4835-bf31-35705f9dfa7f,Steven Warren,36,Timor-Leste,Monitor,618.0,3,2023-12-24,1854.0
+3fc1424b-336f-410e-ba18-3bdd183a8ac7,Jane Jones,28,Bouvet Island (Bouvetoya),Monitor,297.24,4,2024-07-06,1188.96
+aec66cfb-a9be-4e36-87dc-5c31ef49ada3,April Delacruz,32,Nigeria,Laptop,534.98,2,2025-01-19,1069.96
+1cfa6c6d-89bc-48f5-964f-e48314322b91,Melissa Holland,71,Peru,Headphones,1071.34,4,2024-11-02,4285.36
+5a474305-abec-45dc-a427-cd27c1469f1c,Daniel Henry,24,Iceland,Headphones,734.48,4,2024-04-20,2937.92
+8df7e9a5-44b9-4da8-ac26-a9454831b520,Deborah Ho,28,Netherlands,Laptop,1449.54,1,2024-08-30,1449.54
+b5db5f91-475c-4474-a332-acf7d0244d33,Jack Finley,61,Cook Islands,Monitor,135.47,1,2025-10-30,135.47
+b390890d-6eb8-494c-a562-39f30a43d37b,Suzanne Hernandez,38,Kyrgyz Republic,Phone,391.02,5,2025-04-16,1955.1
+8901d1bc-d0b0-427e-964c-fb374ec31e56,Brandon Grant,28,Angola,Monitor,1090.03,3,2025-01-01,3270.09
+c339e8ab-8d26-4ee7-a4a5-1b8f6183c344,Rhonda Murray,50,Iceland,Phone,1319.62,3,2024-09-03,3958.8599999999997
+8969d095-f8b4-4ade-bb5c-d54d6557dac6,Christopher Moore,67,Liberia,Laptop,1192.83,4,2025-09-09,4771.32
+733a12cd-d260-4b7a-875a-4a734e8ba08b,Elizabeth Thomas,54,Romania,Tablet,481.7,1,2025-02-13,481.7
+95bc87d5-e600-41bb-9262-042f68357df3,Lauren Ellis,62,Samoa,Tablet,1144.78,5,2024-12-17,5723.9
+d9beaf19-ec13-4ed4-a7bd-154c5073ca05,Robert Matthews,48,Norfolk Island,Tablet,994.39,5,2024-06-19,4971.95
+1bde5222-1cf0-42bb-a5e5-1b111ba500d6,Jacob Fischer,21,Albania,Headphones,397.53,4,2024-01-09,1590.12
+88e60160-78e3-44cc-85f2-bdba4fefa67f,Charles Meyer,39,Niue,Phone,194.68,3,2024-07-05,584.04
+474f5646-facd-4238-aaaa-42788007fc11,Angel Williams,70,France,Tablet,232.63,1,2025-09-16,232.63
+f060353b-2063-4301-810d-542267d42f2a,Joel Anderson,52,Saint Helena,Tablet,1427.71,1,2024-08-06,1427.71
+70c7ea04-dc1e-425f-a32e-13996f473b23,Gabrielle Knight,19,Liechtenstein,Laptop,1096.56,2,2025-03-13,2193.12
+e926110c-effd-46d8-8676-205c694ede45,Kara Mitchell,54,Ukraine,Laptop,1314.4,4,2024-12-11,5257.6
+224df043-21c9-4d26-a0f8-52cf2d698e01,David Walton,37,Nauru,Phone,1377.55,2,2025-10-28,2755.1
+1ccdc51a-275a-4f58-b23d-5853ea43f03f,Susan Long,71,Guernsey,Headphones,383.66,5,2024-02-15,1918.3000000000002
+7a9a3b73-16b2-4b93-b6ae-65ccd809c232,James Gutierrez,45,Latvia,Tablet,1240.24,1,2024-01-06,1240.24
+0a6b820a-93ae-4751-a410-a662fa64c01f,Regina Payne,60,Gibraltar,Monitor,952.22,3,2025-02-28,2856.66
+bf111407-45db-46ab-be6d-d38051833285,Caitlin Walton,75,Saint Pierre and Miquelon,Laptop,1024.24,3,2025-08-24,3072.7200000000003
+1d091bcb-ff40-4d9d-954a-ff28ca346e49,Rachel Torres,21,Guernsey,Laptop,1173.02,2,2024-05-14,2346.04
+855aa69b-34e8-4d01-b3f1-6e46cf07e4b0,Audrey Osborn,36,Monaco,Tablet,489.95,4,2024-12-10,1959.8
+a6143070-42ee-4e06-811a-9847556180e7,Jesse Brown,30,Bolivia,Tablet,893.91,3,2024-02-18,2681.73
+230e9021-a18f-4fa8-aaf5-037a38e9e41c,Richard Whitney PhD,72,Kyrgyz Republic,Phone,1195.04,5,2025-10-20,5975.2
+18e6ecf8-0ec9-401f-b378-e9b33cce524c,Tyler Rodgers,20,Australia,Monitor,1129.21,4,2024-09-22,4516.84
+1a8f3f98-1795-4fdc-b097-695e46ba2b24,Elizabeth Foster,53,Korea,Monitor,1160.51,1,2025-05-13,1160.51
+27285f62-1979-437f-99f8-0f6881bb514c,Brandy Fox,32,United States Minor Outlying Islands,Laptop,1341.09,3,2025-08-19,4023.2699999999995
+1d9dc85f-cc5e-4103-8dd2-50554f48f7c6,Laura Cox,28,Tokelau,Monitor,1405.24,3,2025-07-25,4215.72
+c1142f31-b72b-4632-b540-381381857d2e,Donald Butler,54,Saint Kitts and Nevis,Laptop,633.7,4,2025-02-13,2534.8
+17b7b168-19c5-4858-8e0e-36563e112045,Mark Contreras,70,El Salvador,Headphones,1291.31,4,2025-10-23,5165.24
+80761e65-bb29-4365-80b0-3f7ae786eb0f,Richard Rodriguez,36,Tanzania,Headphones,1251.58,2,2025-09-13,2503.16
+9e653625-4925-4bf7-8ab6-ab52868d4aa0,Bruce Garrett,35,Eritrea,Headphones,474.04,4,2025-11-23,1896.16
+8d72a2a1-5ec8-4059-b560-1dd99e8f095b,Mary Gonzalez,73,France,Laptop,844.82,4,2024-10-31,3379.28
+c41b1e08-53ac-4606-a507-175f4dffd9fa,Alexander Cruz,25,Portugal,Laptop,1493.16,3,2024-02-22,4479.4800000000005
+45fe2192-91e2-486c-8f17-4491cf766155,Taylor Woods,25,China,Tablet,825.69,1,2025-12-07,825.69
+a16a85f3-4d6e-4b49-af3e-aadc2cf7b174,Stephen Garcia,72,Libyan Arab Jamahiriya,Phone,604.02,1,2025-02-08,604.02
+5299437c-69ae-463e-b60a-30a3927cf4d3,Denise Rodriguez,20,Kyrgyz Republic,Phone,1436.03,1,2025-05-28,1436.03
+0fa76830-ae23-4ccb-bce4-96106e62a8eb,Michael Kelly,54,Eritrea,Headphones,956.66,5,2025-11-10,4783.3
+6176c4b5-4e14-4aa6-846e-ac4798d59fab,Misty Gillespie,63,Marshall Islands,Phone,1132.4,3,2024-01-18,3397.2000000000003
+52d7fdfc-8802-4223-96ad-acb7782035bc,Taylor Suarez,48,Lebanon,Headphones,1460.02,3,2024-03-16,4380.0599999999995
+e2d93317-5ae6-463f-bc7b-922aba9b4712,John Wilson,72,Panama,Headphones,84.13,4,2025-04-09,336.52
+fa4e9db8-b189-46ec-9a28-c4adc37807c7,Crystal Scott,20,Algeria,Laptop,256.98,3,2024-10-03,770.94
+e731323d-5a5d-4c90-880c-1b89ad23e6b8,John Watts,31,Jordan,Phone,1347.65,3,2024-04-16,4042.9500000000003
+212d0234-4278-4e8f-8335-9026e3dedb88,Mark Nichols,30,Norway,Tablet,1467.48,5,2025-04-29,7337.4
+b7b528e5-906d-4edc-8d5e-ed8b9353f8ed,Nicole Graham,54,Turks and Caicos Islands,Monitor,435.35,1,2024-03-22,435.35
+b0c16144-6dac-4662-b611-aebeef68a138,Wendy Hays,53,Montenegro,Tablet,651.42,4,2024-05-27,2605.68
+1f8048b7-01e8-470b-afde-58b05f7c48b8,Janet Johnson,64,Luxembourg,Tablet,464.89,2,2024-01-16,929.78
+b97dc712-a479-46bc-925f-0ecd611a1b5b,Daniel Jones,66,Niger,Phone,840.7,3,2024-07-25,2522.1000000000004
+ba5f1b24-6b8e-4033-b872-6955e9d140b3,Richard Barry,37,Armenia,Monitor,1483.68,2,2025-11-11,2967.36
+f1044b51-3e08-4169-a64c-f76ee8b22c83,Lauren Waller,52,Mongolia,Phone,281.1,1,2025-06-11,281.1
+abf05024-3b8d-482f-8f87-ba50592eee0d,Patrick Ford,31,Kenya,Tablet,570.51,1,2025-03-18,570.51
+85f26506-1072-4644-a1ef-5bc50af8b48a,Kathy Evans,28,Estonia,Laptop,261.44,1,2025-05-10,261.44
+1fd42339-7c17-478e-89e5-186779e05b6d,Lisa Kelly,54,Sweden,Phone,385.85,4,2025-04-20,1543.4
+86675963-b59c-4452-8e2d-cf7257d2f173,Mitchell Stevenson,72,Cocos (Keeling) Islands,Monitor,1295.01,3,2025-09-04,3885.0299999999997
+12ad8e46-2175-44e3-b029-8b77cc4828c3,Russell Berry,40,Rwanda,Monitor,1211.6,2,2025-09-23,2423.2
+7e4fec2c-0e9c-4c0c-9b82-8347d700823f,Chelsea Valdez,55,Niger,Laptop,916.86,2,2025-02-14,1833.72
+9db98df2-715c-486e-9c4e-db1aaa7ad38f,Sheri Wade,75,Brunei Darussalam,Headphones,1318.13,2,2025-10-18,2636.26
+94a586ae-f53a-4b9c-9051-b9e1e4c2995c,Robert Schmidt,57,Antarctica (the territory South of 60 deg S),Headphones,616.04,2,2024-01-26,1232.08
+771af586-cfe9-4e78-8b04-a75a14b1e29f,Joel Bryant,24,Congo,Laptop,1129.26,1,2025-07-04,1129.26
+466aeacd-7e1f-407a-a595-aae99d0d35bf,Tara Stanley,56,Tajikistan,Phone,947.28,2,2024-06-10,1894.56
+20517242-53f6-4544-aaf2-ed0681956753,Brian Ramirez,58,Jordan,Tablet,464.42,3,2025-11-26,1393.26
+789be0d1-82cf-43a3-8897-807137d1d81b,David Jones,25,Niue,Headphones,1173.27,4,2024-04-23,4693.08
+f10cd582-4c38-451c-a07e-fea44e8c03b3,Brianna Turner,48,Turkey,Laptop,111.46,2,2025-10-20,222.92
+dbf288dc-41ab-4875-ad04-1d828b02fc0e,Amber Turner,28,Martinique,Phone,1213.37,4,2024-02-06,4853.48
+eb75041b-2d35-4a55-afd1-da37e33861c0,Heather Jimenez,24,Nepal,Tablet,512.42,4,2025-05-23,2049.68
+faf9ba8f-9e13-4750-9263-e9a4241ee090,Lisa Woods,47,Madagascar,Headphones,373.49,4,2024-06-24,1493.96
+b0f8f982-3934-4a6c-9bed-cc88dca3310f,Jennifer Rivers,67,Austria,Phone,263.09,5,2024-05-05,1315.4499999999998
+6e7328d5-c55a-4223-bcd0-8dfb61c54a49,Nathaniel Larson,41,North Macedonia,Tablet,366.31,4,2024-10-25,1465.24
+ecea2fb2-2bff-4a34-899e-00db0d3950b0,Michael Tran,42,Jordan,Monitor,379.54,2,2025-06-16,759.08
+4c2dcb61-26eb-4b0d-a404-4be88d81437c,Samantha Michael,73,Nigeria,Headphones,1116.25,3,2025-09-01,3348.75
+89804699-381c-4b03-ab61-bffb67df68a2,Natalie Taylor,60,Liberia,Tablet,127.74,2,2024-03-14,255.48
+ddbab7c6-0b76-4c83-a0e5-f17095df53c8,Jordan Keller,36,Bolivia,Monitor,58.38,1,2025-09-01,58.38
+a40f6ef1-dc05-4d3f-b4e3-eca6961ee7fa,Ruth Carter,42,Kyrgyz Republic,Monitor,1435.23,3,2024-04-01,4305.6900000000005
+9a78a79a-28e7-440a-9fe6-7fe8d3842ecb,Mark Johnson,27,Russian Federation,Tablet,206.21,1,2025-10-07,206.21
+ef068308-96da-44e7-bb97-7b38c8d3befa,Matthew Evans,41,Indonesia,Headphones,538.24,2,2024-10-02,1076.48
+4b8579b9-5b36-466b-8fc1-266c822800df,Jimmy Richardson,32,Northern Mariana Islands,Laptop,478.06,1,2024-05-05,478.06
+42b45325-5a20-444f-9c3e-c69770651d7a,Tyler Parker,28,American Samoa,Phone,1001.57,4,2025-04-08,4006.28
+b283791d-ff91-485f-9350-c34f78caf3ef,Meagan Cervantes,58,Colombia,Headphones,647.18,2,2025-06-20,1294.36
+066ef018-b4cf-4f1d-a29f-e671ca2f8b7a,Theresa Buckley,59,Congo,Monitor,1237.72,1,2025-09-30,1237.72
+1982e19b-eab3-4666-9ea5-c7decf755005,James Martinez,47,Latvia,Monitor,549.47,2,2025-02-10,1098.94
+73e8cb67-3104-49bb-9888-8496021cfcda,Samantha Gonzalez,41,Christmas Island,Headphones,986.3,5,2025-05-12,4931.5
+94d6add3-cf5d-4f30-8c34-63ecca405999,Gregory David,29,Indonesia,Laptop,643.07,4,2025-02-05,2572.28
+b00772b0-8dc8-4954-8f86-87697786da8a,Elizabeth Wilson,20,Kenya,Headphones,290.84,2,2025-01-19,581.68
+df3550fd-3195-47eb-8f67-50c2f9424782,Michael Mitchell,45,France,Phone,821.74,5,2024-08-06,4108.7
+29994333-1d3f-456e-890e-9e54cbb6dc5c,Larry Johnson,70,United States of America,Phone,866.44,4,2024-12-20,3465.76
+713a7435-9e2d-435c-8eff-ad84722b8da5,Michael Poole,42,Guyana,Laptop,811.41,1,2025-03-13,811.41
+6c956877-7029-42c9-8d0f-ff5a5f34aa5b,Michael Fowler,26,Eritrea,Monitor,243.35,2,2024-05-08,486.7
+9bfd6232-4dee-4ced-aa66-4fc59a91691a,Maria Ford,19,Congo,Laptop,1157.48,1,2025-02-15,1157.48
+a241fd31-942c-47cd-b2de-8ab9b5d5a4bb,Brianna Soto,59,Benin,Monitor,880.68,2,2024-01-01,1761.36
+f07fe7d2-b4bf-483d-9522-1407fe631733,Julie Buchanan,50,Singapore,Tablet,1415.45,5,2025-09-07,7077.25
+90925ea8-8a22-45d5-bcf5-1902dbf277e2,Douglas Dunn,26,United States of America,Monitor,157.42,2,2024-06-28,314.84
+75df5284-f625-4dd6-9f58-b7f002edcdb2,Mr. Devin Johnson,26,Solomon Islands,Monitor,86.34,3,2024-05-17,259.02
+5eaf851b-b08d-42b7-b7b4-668d055dad0c,Troy Huffman,70,Jersey,Laptop,672.93,2,2024-11-09,1345.86
+ae26da74-27b7-4b91-81d8-8d9c1cac669b,Emily Garcia,45,Saint Barthelemy,Tablet,94.64,3,2025-05-05,283.92
+982dc7a7-4ccd-430e-913b-55ab20126406,Sandra Thompson,75,Hong Kong,Headphones,891.69,5,2025-04-02,4458.450000000001
+38b4b71f-d5ef-47aa-a09e-f7eeb6fad680,David Brown,34,Czech Republic,Phone,523.03,2,2024-11-24,1046.06
+b264ca77-233a-4762-af44-2fa0a713e600,Aaron Morgan,71,Vietnam,Tablet,132.33,3,2024-02-28,396.99
+a4f1ece2-06bd-48a2-af76-d1df6effcf04,Christina Fowler,45,Honduras,Monitor,215.26,1,2024-11-09,215.26
+789526d5-e6df-448e-9696-6d208b276933,Colleen Elliott,38,Sweden,Laptop,1160.82,3,2025-02-06,3482.46
+5c3af2b0-1d72-4a2b-b97e-a5dd09a067e8,Shawn Santana,75,Bouvet Island (Bouvetoya),Monitor,329.64,3,2023-12-14,988.92
+db9a0c0e-63ac-40b1-96eb-cbf840a13d1e,Margaret Morales,24,Martinique,Phone,1116.04,4,2024-01-30,4464.16
+fb6cce36-0574-48cc-9877-5870d9806fe7,Margaret Perez,63,United States Virgin Islands,Phone,63.14,3,2024-06-05,189.42000000000002
+b021429b-d469-4c84-819b-ad88f1274af0,Laura Norman,67,Holy See (Vatican City State),Tablet,752.8,2,2025-12-08,1505.6
+d132862e-ca6d-4ca9-9432-805982abc8ef,Susan Smith,32,Sierra Leone,Laptop,1156.58,3,2025-07-15,3469.74
+360bced3-2d1d-4f24-9d43-0d578690f9f0,Dr. Steven Jackson,74,Guatemala,Monitor,1320.59,2,2025-05-28,2641.18
+21586303-c2d3-4af4-915e-ba62175eb280,Aaron Harrison,21,Ecuador,Tablet,500.86,3,2024-06-22,1502.58
+47f68e7c-88c4-45f2-b846-a55cf52b488f,Peter Gardner,27,El Salvador,Tablet,229.81,4,2024-12-21,919.24
+238ea515-e977-4003-9543-77ce98addcab,Rebecca Burton,31,Norway,Monitor,1361.97,2,2025-08-24,2723.94
+31e50364-fb3b-471f-bd3d-2282a947b0cd,Jeffery Orr,50,Korea,Monitor,665.2,4,2025-05-12,2660.8
+5cf93b1d-c77f-488f-8be5-ec494e072f65,Karen Smith,54,Tanzania,Laptop,694.66,4,2024-01-01,2778.64
+476f09db-88fd-4727-99c2-d8e0a0a75101,Brandy Shepherd,55,Norway,Tablet,1241.11,3,2024-06-24,3723.33
+83b197b5-964c-4273-8737-5612d1b20f7e,Alexander Henson,60,Botswana,Tablet,1482.88,3,2023-12-22,4448.64
+546ed4a0-af4f-4588-996e-fa7fbbe79237,David Mason,35,Faroe Islands,Phone,545.55,4,2024-02-02,2182.2
+3d4ac3ab-9ef4-4d3e-b1a8-93c1f563ca2d,Brandon Macdonald,46,Netherlands,Laptop,211.35,5,2024-06-08,1056.75
+0ebb133e-9d03-4690-8285-647bb79eef34,Jennifer Powers,34,Tuvalu,Monitor,111.31,1,2024-09-07,111.31
+1299bd7a-d4a9-447f-bfc6-bc41a9c3ed9d,Randall Ruiz,25,Suriname,Laptop,235.86,5,2025-10-22,1179.3000000000002
+184697e6-3a52-4eb2-a634-af8be4b457c7,Shane Mcgee,42,Saint Martin,Laptop,702.92,2,2024-03-17,1405.84
+40a6f637-738e-470e-9dff-611d0e1a1c55,Courtney Payne,29,Saint Kitts and Nevis,Monitor,911.31,4,2025-01-10,3645.24
+fda775e0-186d-4dc9-a1bd-c0d85431ea89,Peter Martinez,68,Niue,Phone,655.22,4,2024-01-28,2620.88
+c7965072-2e84-440c-bf0f-87a45d2a2546,Matthew Bell,29,Niger,Phone,784.51,3,2024-10-10,2353.5299999999997
+0cd835e4-23a2-44e2-8956-517b309cb876,Robin Alexander,33,Uganda,Tablet,1377.37,2,2025-04-14,2754.74
+818d214c-d618-44c0-9724-36f168f7f2ba,Michael Smith,57,Bhutan,Tablet,1203.21,1,2024-11-18,1203.21
+d7136668-d88d-4130-89fd-8bde28a8cc8e,Lindsey Baker,23,Tokelau,Monitor,332.42,4,2025-07-28,1329.68
+becd46e0-26e4-4d3d-bff8-dbcb952edd15,Jared Green,29,Sudan,Headphones,956.74,1,2024-02-26,956.74
+09922f84-6a42-4673-9911-8589d1429aeb,Molly Wright,59,Congo,Headphones,1482.16,3,2025-02-11,4446.4800000000005
+ea5c4a60-2255-40ac-aa7c-f69a4e4ddaa4,Clinton Howard,20,Italy,Laptop,214.68,2,2024-04-22,429.36
+ade19c35-b486-4738-a96a-c0d715193bdd,Julia Smith,28,Zambia,Monitor,601.88,1,2024-11-02,601.88
+347856f8-e998-4522-8a71-7568abecb38e,Cynthia Juarez,60,United Arab Emirates,Headphones,114.54,4,2024-05-26,458.16
+0c706b1a-50ae-46f4-a21a-8780af6c29c2,David Liu,24,Tuvalu,Headphones,1244.79,2,2023-12-13,2489.58
+fe043ef7-79e7-4b5c-a0f0-1fc65d73f6fb,Christopher Ross,24,New Caledonia,Laptop,869.71,5,2025-04-06,4348.55
+ab349749-25d4-4c29-b5e5-eebb4be888c2,Bridget Cain,75,Brunei Darussalam,Tablet,299.44,2,2024-08-21,598.88
+b16ea8c6-4bfc-4b00-b59c-cf23f6c8b96f,Amy Lamb,18,Uzbekistan,Tablet,132.63,1,2024-03-31,132.63
+369ea794-0330-4e78-b336-938c4d768417,Grant Lloyd,36,Serbia,Phone,1478.48,3,2024-02-01,4435.4400000000005
+cd692f55-fe76-4e31-84b0-939ae3889bb9,Lindsey Conley,18,Holy See (Vatican City State),Phone,1466.28,4,2025-07-30,5865.12
+8d5fcfc6-afec-456c-94b2-d4282ba92535,Valerie Smith,72,Greece,Monitor,1135.82,3,2024-08-21,3407.46
+5182f11c-3bc1-492a-8cdb-ade2af20fa86,Rebecca Davis DDS,49,Costa Rica,Headphones,1210.21,1,2025-10-16,1210.21
+60e68169-1d4b-4961-8152-d35c8ca37d5e,Monica Cannon,45,Ghana,Tablet,639.53,5,2025-07-01,3197.6499999999996
+a0353e73-005f-4750-b7e4-541163451de1,Melvin Sanchez,54,Panama,Headphones,169.61,2,2025-09-04,339.22
+adfd8010-e988-49d3-8dd0-c00ed478ce34,Donna Ware,39,Dominica,Monitor,874.96,5,2024-05-21,4374.8
+eb36d393-d651-4957-85a1-75d5a73ce79a,Kimberly Barrett,21,Japan,Monitor,750.93,3,2025-10-17,2252.79
+8cc54d12-2b17-40e2-9b2c-d2fb1fd56f45,Ralph Franklin,54,Mayotte,Laptop,246.05,3,2025-08-31,738.1500000000001
+5fd3baa1-a862-4487-9b1c-a239dfeb6737,Matthew Wallace,59,Saint Martin,Phone,1231.28,3,2024-11-16,3693.84
+415d16da-9259-4482-8ea4-28b605f61201,Barbara Nelson,41,Netherlands,Monitor,947.62,1,2024-06-05,947.62
+dfc41e79-3281-4a53-9914-ad5a0f4d5650,Tammy Chan,58,Venezuela,Tablet,432.14,3,2025-07-15,1296.42
+28344721-d6c0-4f60-8343-bffcd54ac184,Marissa Lawrence,41,Gibraltar,Phone,370.3,3,2024-03-06,1110.9
+f67f71b7-a5e1-4080-924b-b3f7cf1f3282,Andrew Johnston,73,Comoros,Monitor,1092.42,1,2025-05-07,1092.42
+0fc10a83-8613-44b7-bf0e-b3c7d6a911fe,Ellen Estrada,56,American Samoa,Laptop,900.42,5,2024-03-06,4502.099999999999
+913b990f-507e-46c3-872f-03903d3704e6,Cheryl Quinn,30,American Samoa,Headphones,250.1,4,2023-12-14,1000.4
+774ff4c8-d364-41d0-b882-2e9943a7f8ef,Jennifer White,72,Isle of Man,Laptop,344.49,5,2025-02-18,1722.45
+294759be-4896-4de5-89ab-1d6c91a5745b,Christopher Anderson,53,Morocco,Phone,507.85,2,2024-04-18,1015.7
+66d2e77a-222a-431f-b9a3-69571a3f748f,Dr. Henry Gay,48,Panama,Headphones,525.75,2,2025-05-26,1051.5
+5afa6eed-8382-4e39-9c05-ad63f29cf51c,John Hart,73,Belize,Phone,537.0,1,2024-05-19,537.0
+cc830b9c-5322-47e7-aef7-12c6c6516d79,Ms. Karen Hale,42,Georgia,Headphones,993.48,4,2024-07-02,3973.92
+40de03cb-b340-4c52-9ff6-0374085eb44c,Paul Moody,29,Bahrain,Phone,694.33,1,2025-10-15,694.33
+e0a0807d-b1dd-4d89-8125-8089fb72951f,Robert Collier,18,India,Monitor,1089.63,1,2025-02-05,1089.63
+0291ffb2-201b-4f3c-a7fd-47dcf074a70f,Jessica Cross,53,Antigua and Barbuda,Headphones,277.85,4,2024-09-01,1111.4
+e97ab23c-7bd8-4f6d-a455-83a163c4e355,Alexis Simpson,42,Papua New Guinea,Headphones,1256.7,3,2024-08-09,3770.1000000000004
+5fe62b02-2d11-4456-89c5-7d73fc117ad2,Stephanie Vasquez,22,Saint Barthelemy,Tablet,492.26,5,2024-03-08,2461.3
+432a4c49-91a4-4e30-80ff-851675b996df,Paul Hudson,64,Zimbabwe,Monitor,164.34,3,2024-10-14,493.02
+794e87cd-a933-4568-a24d-a6a4802936ff,Renee Fox,64,Russian Federation,Phone,1362.28,5,2024-11-09,6811.4
+b978864a-af8d-4cf3-b125-052c6186f8ae,Sara Johnson,58,Pakistan,Monitor,275.39,3,2024-01-12,826.17
+e134eb87-5d71-49e3-961b-275c413cd64c,Ashley Castillo,44,Bahrain,Monitor,1470.66,4,2024-03-23,5882.64
+1bcb6801-9f1f-4b53-a416-517d8d48f9f5,Emily Clark,40,Saint Martin,Headphones,724.35,5,2024-04-02,3621.75
+4ea5f72c-ede3-4c6d-a182-8f7ecf0d705c,Teresa Gardner,38,New Caledonia,Laptop,944.43,1,2024-12-16,944.43
+9e57c69f-9929-4fce-997d-b7a00460085e,Kelly Maxwell,39,Faroe Islands,Monitor,1085.62,4,2024-11-16,4342.48
+4461963e-9928-4334-b1ad-abf02b504b64,George Decker,18,Swaziland,Headphones,489.16,1,2024-08-09,489.16
+4e8555c8-ee1e-4248-8c26-076a3058480c,Angela Hines,21,Bermuda,Headphones,711.95,5,2023-12-27,3559.75
+dca2d7dc-efe2-403b-aae9-29276771dfa5,Glenn Wells,38,Cook Islands,Phone,964.58,4,2024-05-18,3858.32
+89b83259-3244-42d0-885c-5972ae2e1b6d,Donna Cunningham,21,Afghanistan,Laptop,819.9,2,2024-01-31,1639.8
+baae6b1c-a3a0-4f09-b7d4-9d029ca8576e,Ashley Pena,38,Cape Verde,Phone,947.63,3,2024-12-15,2842.89
+1c5673ab-2d4a-4349-b3de-4c6ec3ac32a9,Annette Garcia,66,Russian Federation,Tablet,548.5,3,2024-05-16,1645.5
+0a3129f6-7304-4170-9f6d-74e807c74413,Brian Mcmillan,47,San Marino,Headphones,1473.1,5,2024-11-12,7365.5
+148c9dd1-58df-46bf-98e5-a5ab5a62ff0f,Kristina Clark,70,British Indian Ocean Territory (Chagos Archipelago),Laptop,495.68,2,2024-06-13,991.36
+53fc80a6-51ae-4236-bbdc-ac0ee9a8819f,John Mcdonald,61,Liechtenstein,Laptop,1307.25,1,2024-10-03,1307.25
+ae515e23-0507-4317-a00a-83fb30039918,Denise Wood,47,Philippines,Phone,312.28,4,2024-03-22,1249.12
+f21311ea-abda-4817-afb2-0bd9a17ae76d,Dana Mann,62,Congo,Headphones,1278.77,1,2025-10-08,1278.77
+1224f269-e7a7-4333-9625-f242355cc48d,Rodney Crawford,21,Belize,Monitor,1383.6,5,2024-02-12,6918.0
+9b959c34-5f6b-46e7-ae82-0b7701c2fe83,Matthew Martin,70,Libyan Arab Jamahiriya,Headphones,457.26,3,2025-01-29,1371.78
+fdaf055c-163f-4053-a8f0-b164bc13787c,Margaret Long,64,Indonesia,Tablet,1110.69,5,2025-10-30,5553.450000000001
+d819486e-9c4e-404e-acba-8718b0ec50b9,Isaiah Shepard,51,Bhutan,Headphones,789.95,2,2024-08-31,1579.9
+eae5a9c7-662c-45f8-b21e-f5dc6d6dec98,Julie Smith,71,Christmas Island,Monitor,1188.41,2,2024-08-13,2376.82
+b0481534-2d03-46fd-a0b6-8d92e901bab9,Stacy Martin,48,Lesotho,Headphones,626.56,4,2024-02-16,2506.24
+44178ddd-007f-46f5-8ec1-6159b9c78b7f,Jeffrey Vasquez,39,Yemen,Tablet,925.81,5,2025-11-14,4629.049999999999
+9465630b-ae86-4239-a5a3-7232830bbb9f,Jamie Lawson,34,Uganda,Monitor,941.06,5,2025-01-19,4705.299999999999
+3fd91f06-806a-4c0f-98a3-f090aa812735,Maria Marshall,42,Guyana,Tablet,344.77,1,2024-03-11,344.77
+18ee6222-182a-450e-b1c1-94b2f4b0c580,Kara Lopez,65,India,Tablet,438.99,3,2024-05-22,1316.97
+f2e473c0-edb9-4924-a287-77da3778b546,Robert Gray,62,Saint Kitts and Nevis,Laptop,513.27,2,2024-02-17,1026.54
+6a39352f-8233-48d6-b631-c98f33ee234f,Sarah Henderson,49,Costa Rica,Monitor,824.42,1,2025-06-16,824.42
+3d127c0c-20cd-4459-bd67-00dad7932ae9,Jessica Frye,73,Nepal,Headphones,317.52,4,2024-01-18,1270.08
+929b8eb9-40cf-494e-b0ef-22b930e5c4be,Ms. Sherry Franco,68,Western Sahara,Headphones,198.77,4,2025-07-14,795.08
+50ff03cd-13a0-4c98-ad28-09ec12a668b5,Steven Peters,65,Gambia,Tablet,1117.68,3,2024-06-26,3353.04
+14b0780d-b568-4f5f-99bd-4871104e1417,Yvonne Foster,68,Cocos (Keeling) Islands,Laptop,1253.63,5,2024-02-12,6268.150000000001
+8d6e5854-a935-4515-8d89-6fd2fc4cf717,Michael Sims MD,55,Bhutan,Tablet,984.79,3,2024-07-17,2954.37
+7cef760d-fa1c-4332-8c0d-1b18548517b4,Brittany Cox,40,Armenia,Laptop,950.62,3,2024-06-21,2851.86
+555796a5-739b-49a5-9117-df5322746adb,Heather Williamson,70,Luxembourg,Headphones,227.26,4,2025-08-16,909.04
+55de02f8-1bab-4c28-97ce-83da513ea3f2,Chad Nelson,74,Oman,Headphones,184.16,4,2024-06-06,736.64
+45750621-3b70-4a12-accb-be322a33cdab,Jeffery Perez,39,Guinea,Monitor,156.85,5,2025-10-13,784.25
+e0f4f208-cd1a-4430-bf90-c904b8c6679b,Jose Cross,69,Namibia,Phone,697.94,2,2025-07-03,1395.88
+96fc3abc-2bf2-4b58-a1a0-c77da268d021,Maureen Davis,30,Turkmenistan,Headphones,353.24,2,2025-09-04,706.48
+3ed54d23-da94-48d7-8ef4-6da81b76cd77,Justin Schwartz,56,Marshall Islands,Headphones,221.64,1,2025-08-02,221.64
+d33b60a0-a016-4309-a8cc-286392a32090,Mrs. Gina Sanchez,70,China,Laptop,145.99,4,2025-09-23,583.96
+f075be62-1d43-41c6-8f24-afdd312f0e7a,Tonya Kim,67,Yemen,Phone,1265.4,1,2025-06-22,1265.4
+7d2e8a98-46f0-4fff-9521-0b48066dc69d,Angela Villa,25,United Arab Emirates,Phone,775.72,1,2024-08-19,775.72
+deac90a3-4acb-4b6e-87e2-ded309ef37d2,Sally Franco,67,Seychelles,Monitor,1334.42,3,2023-12-20,4003.26
+a617c314-df6f-49ca-ad1f-38f3f2964d1a,Jill Ritter,24,Tokelau,Headphones,634.84,5,2023-12-12,3174.2000000000003
+135eec0f-b6d1-4b27-a6bd-b65a90bb7ea9,Sandra Gilbert,49,Argentina,Monitor,842.85,5,2024-02-02,4214.25
+39f1ff2f-560e-4a49-a9ee-329442717a4b,Joshua Hays,20,Bosnia and Herzegovina,Headphones,113.09,3,2025-12-08,339.27
+a861a469-9360-41e2-9d30-84bcb7b9a68e,Stephanie Cameron,36,Norfolk Island,Tablet,348.58,3,2024-05-12,1045.74
+0ffef9d8-d529-4e7f-98d4-a120abb01001,Alexis Hall,52,Kazakhstan,Tablet,1123.3,4,2024-05-09,4493.2
+4154ffa6-26c9-44ba-b9e3-2c8d76601396,Mitchell Davenport,35,Kazakhstan,Laptop,172.97,3,2023-12-14,518.91
+23b7a511-aa1c-4004-8c02-1d145e4858ac,Matthew Day,18,Norway,Headphones,678.39,5,2025-06-04,3391.95
+30705a8f-99c5-4f72-a376-eb7f722d9758,Adam Mcclain,74,Turkey,Headphones,172.26,4,2025-06-17,689.04
+f89b59fd-9452-4a4c-8ea1-eace12e7e197,Crystal Blackwell,64,French Southern Territories,Headphones,934.65,5,2025-05-31,4673.25
+1a15fc4a-1a61-4ef9-bb16-4dfe617a1950,James Trevino,34,Central African Republic,Tablet,782.64,4,2025-07-19,3130.56
+5d95fde3-cd4e-4ec1-8930-2656dc03760f,Erik Davis,20,Djibouti,Headphones,1042.58,3,2025-05-15,3127.74
+b5b6d583-396f-4ffa-b583-c0ce72b3f40a,Victoria Leach,35,Brazil,Laptop,77.65,1,2024-07-12,77.65
+39a888db-ac31-4a39-90f3-aacdecf08256,Michael Thomas,56,South Georgia and the South Sandwich Islands,Tablet,723.48,1,2024-10-09,723.48
+e57ef354-be7d-4079-bbe1-412958c3d37f,Daniel Roy,29,Iran,Laptop,803.5,3,2025-06-08,2410.5
+8602a5c0-4137-426e-a919-bb700a6faa95,Crystal Hall,58,Guadeloupe,Tablet,1154.85,1,2025-01-14,1154.85
+345df6c6-ab98-4305-b915-cb1ea1fc6ba6,Debbie Davis,70,Latvia,Laptop,234.05,2,2024-01-29,468.1
+842fcc0f-43fb-4fd1-8345-ab4854a5f75f,Bonnie Mitchell,58,Liechtenstein,Phone,1064.27,3,2025-07-30,3192.81
+394f3079-f51f-4215-a81a-1ba156fb07df,Desiree Anderson,43,Aruba,Phone,1380.16,1,2025-07-25,1380.16
+bc311b43-2d10-4bbc-ac25-116e2eaab881,Seth Brown,30,Falkland Islands (Malvinas),Headphones,503.43,1,2024-08-21,503.43
+3617caca-4a24-4d04-b82e-033e0f909a69,Nancy Campbell,75,New Caledonia,Monitor,1127.09,5,2024-10-28,5635.45
+73f39914-af6f-416b-804a-263d6404eb8b,Stephen Miranda,47,Liberia,Monitor,397.31,5,2025-06-20,1986.55
+08c2bf9e-0a43-435b-9f4b-4841d0666648,Allison Johnson,66,Nigeria,Monitor,1391.86,2,2023-12-12,2783.72
+eb295b5e-7f5a-445d-90af-60489e1c3521,Anthony Robles,35,Netherlands Antilles,Tablet,791.83,3,2024-09-07,2375.4900000000002
+28f2c6e9-5d84-4ec2-ad06-d9f53a1937b2,Harry Taylor,62,Chile,Laptop,223.12,1,2024-09-11,223.12
+0c7d3a54-8945-431b-a2fe-18d858d9f84a,Raymond Taylor,40,Sierra Leone,Headphones,1479.48,3,2025-04-19,4438.4400000000005
+fb85a7ba-910e-487a-a2e5-36a1250747d2,Lauren Fisher,56,Macao,Tablet,1332.16,2,2025-11-17,2664.32
+8b9547de-8d6a-4e6e-ac57-b1a04aaa4ffd,Jason Hoover,71,Belarus,Laptop,1303.65,3,2024-07-24,3910.9500000000003
+a6181ec4-c61a-40d4-85f2-efb044df5d00,Jennifer Gonzales,47,Turks and Caicos Islands,Monitor,794.44,4,2024-09-08,3177.76
+fdaed51f-89f6-4b9e-94a3-7f6a73becd5f,Alex Gonzalez,61,Montserrat,Headphones,1005.2,4,2024-05-26,4020.8
+aac481b3-6cd0-4a4a-b933-ab8b9e4e221c,William Moyer,24,Mozambique,Laptop,979.14,5,2025-11-26,4895.7
+2d8d99f7-1fed-4062-a17a-ccbd190acc7e,Jason Hicks,49,Kenya,Headphones,829.93,3,2024-04-26,2489.79
+62cd2f5f-94b2-4026-b7b4-5ed42650927e,Amanda Wagner,21,Liechtenstein,Headphones,266.77,5,2024-05-03,1333.85
+5ad861f8-ec6f-4eb4-9037-90648c743638,Angela Kane,33,Micronesia,Headphones,1105.92,4,2024-05-06,4423.68
+d2b57a68-14c2-4ef4-8be9-a93aff3ccea4,Michael Walker,37,Norway,Monitor,1029.73,4,2024-02-22,4118.92
+ce170bab-106a-4b6d-a89c-8309817a22ec,Sarah Gonzalez,45,Czech Republic,Headphones,913.61,3,2024-09-28,2740.83
+d4d9003a-1691-46e4-bbd6-54588fbea44b,Sara Torres,60,Russian Federation,Monitor,1362.53,4,2024-06-19,5450.12
+caf24b37-7da6-4891-8326-e548ebdb2a67,Jeffrey Nelson,58,Suriname,Laptop,184.73,2,2024-07-20,369.46
+6375db3a-d582-4d6d-9439-06b0feb5c781,Paul Cox,33,Guinea-Bissau,Headphones,1272.67,2,2024-11-10,2545.34
+de574552-5ff8-4ece-83e3-a9140ae05836,Daniel Wilson,61,Marshall Islands,Headphones,486.24,2,2024-06-21,972.48

@@ -1,0 +1,71 @@
+# Data Science Template Configuration
+# =====================================
+
+# Paths Configuration
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  models: "models"
+  plots: "outputs/plots"
+  reports: "outputs/reports"
+
+# Data Processing Settings
+data_processing:
+  test_size: 0.2
+  random_state: 42
+  missing_threshold: 0.5  # Drop columns with more than 50% missing values
+  outlier_method: "iqr"   # Options: "iqr", "zscore", "none"
+  outlier_threshold: 1.5  # IQR multiplier or z-score threshold
+
+# Feature Engineering Settings
+feature_engineering:
+  numeric_transformations:
+    - "log"
+    - "sqrt"
+    - "square"
+  categorical_encoding: "onehot"  # Options: "onehot", "label", "target"
+  scaling_method: "standard"      # Options: "standard", "minmax", "robust"
+
+# Model Training Settings
+model_training:
+  classification_models:
+    - "logistic_regression"
+    - "random_forest"
+    - "gradient_boosting"
+    - "xgboost"
+    - "lightgbm"
+  regression_models:
+    - "linear_regression"
+    - "ridge"
+    - "lasso"
+    - "random_forest"
+    - "gradient_boosting"
+    - "xgboost"
+    - "lightgbm"
+  cross_validation_folds: 5
+
+# Evaluation Settings
+evaluation:
+  classification_metrics:
+    - "accuracy"
+    - "precision"
+    - "recall"
+    - "f1"
+    - "roc_auc"
+  regression_metrics:
+    - "rmse"
+    - "mae"
+    - "r2"
+    - "mape"
+
+# Visualization Settings
+visualization:
+  figure_size: [10, 6]
+  style: "whitegrid"
+  color_palette: "viridis"
+  dpi: 100
+
+# SHAP Settings
+shap:
+  max_display: 20
+  plot_type: "bar"  # Options: "bar", "beeswarm", "waterfall"
